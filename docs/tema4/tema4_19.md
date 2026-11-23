@@ -51,7 +51,7 @@ Por ejemplo, si tenemos esta consulta para obtener datos de dos tablas:
 
 ```sql
 SELECT e.nomemp, e.fecnaemp, e.salemp,d.nomdep
-FROM empleado e  departamento
+FROM empleado e, departamento d
 WHERE e.coddep = d.coddep;
 ```
 
@@ -60,7 +60,7 @@ Una vista equivalente sería:
 ```sql
 CREATE OR REPLACE VIEW v_emp_dep AS
 SELECT e.nomemp,ve.fecnaemp, e.salemp,d.nomdep
-FROM empleado e  departamento 
+FROM empleado e, departamento d
 WHERE e.coddep=d.coddep;
 ```
 

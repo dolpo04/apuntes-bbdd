@@ -110,6 +110,13 @@ nav:
       - Creación de Usuarios: tema4/tema4_21.md
       - Privilegios de los Usuarios: tema4/tema4_22.md
       - Gestión de Privilegios: tema4/tema4_23.md
-
-
+  - Tema 5:
+      - Introducción: tema5/tema5_01.md
+      - Inserción de Datos: tema5/tema5_02.md
+      - Borrado de Datos: tema5/tema5_03.md
+      - Actualización de Datos de una Tabla: tema5/tema5_04.md
+      - Inserció de Datos en una Tabla a partir de un SELECT: tema5/tema5_05.md
+      - Borrado y Modificación de Registros con Restricciones de Integridad: tema5/tema5_06.md
+      - Desactivar y Activar Restricciones de Integridad: tema5/tema5_07.md
+      - Importar datos desde un fichero de texto: tema5/tema5_08.md
       
