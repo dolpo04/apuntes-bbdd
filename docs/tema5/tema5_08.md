@@ -1,3 +1,7 @@
+[Documentación oficial MariaDB](https://mariadb.com/docs/server/reference/sql-statements/data-manipulation/inserting-loading-data/load-data-into-tables-or-index/load-data-infile)
+
+[Documentación oficial MySQL](https://dev.mysql.com/doc/refman/9.7/en/load-data.html)
+
 La sentencia `LOAD DATA INFILE` lee filas desde un fichero de texto a una tabla a gran velocidad.
 
 **SINTAXIS**

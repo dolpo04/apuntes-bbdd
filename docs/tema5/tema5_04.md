@@ -40,7 +40,7 @@ Se pueden utilizar un `SELECT`  en la cláusula `WHERE` para que se hagan modifi
 UPDATE departamento
 SET 
 preanu=preanu + 1000000
-WHERE codcen=(SELECT codcen FROM centroWHERE nomcen LIKE 'Prod%');
+WHERE codcen=(SELECT codcen FROM centro WHERE nomcen LIKE 'Prod%');
 ```
 
 *Incrementa el presupuesto anual de los departamentos cuyo nombre empieza por la cadena 'Prod' en 1000000.*

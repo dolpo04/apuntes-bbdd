@@ -55,6 +55,13 @@ RENAME USER Pepito TO Pepito@127.0.0.1;
 SET PASSWORD FOR usuario = password ('contraseña');
 ```
 
+En MySQL la función password() desde su verión 8 se haria de la siguiente manera:
+
+```sql
+ALTER USER user IDENTIFIED BY 'auth_string';
+```
+
+
 **Ejemplo:**
 
 ```sql

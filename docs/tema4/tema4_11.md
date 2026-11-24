@@ -57,21 +57,22 @@ precio_unidad decimal(15,2),
 numero_linea smallint(6),
 PRIMARY KEY (codigo_pedido,codigo_producto),
 FOREIGN KEY (codigo_pedido) REFERENCES pedido(id) ON DELETE CASCADE ON UPDATE CASCADE,
-FOREIGN KEY (codigo_producto) REFERENCES producto(codigo) ON DELETE NO ACTION ON UPDATE CASDADE
+FOREIGN KEY (codigo_producto) REFERENCES producto(codigo) ON DELETE NO ACTION ON UPDATE CASCADE
 );
 
-INSERT INTO pedido VALUES ( 1, 2024/01/01,’observación 1’);  
-INSERT INTO pedido VALUES ( 2, 2024/02/01,’observación 2’);
-INSERT INTO pedido VALUES ( 3, 2024/03/01,’observación 3’);
+INSERT INTO pedido VALUES ( 1, '2024-01-01','observación 1');  
+INSERT INTO pedido VALUES ( 2, '2024-02-01','observación 2');
+INSERT INTO pedido VALUES ( 3, '2024-03-01','observación 3');
 
-INSERT INTO producto VALUES( ‘ARB01’, ‘olivo’,’árbol’,’Viveros la oliva’);
-INSERT INTO producto VALUES(‘PLANT01’,‘jazmín’,’planta’,’Plantación JJ’);
-INSERT INTO producto VALUES( ‘PLANT02’, ‘tomillo’,’planta’,’Viveros Felix’);
+INSERT INTO producto VALUES( 'ARB01', 'olivo','árbol','Viveros la oliva');
+INSERT INTO producto VALUES( 'PLANT01','jazmín','planta','Plantación JJ');
+INSERT INTO producto VALUES( 'PLANT02', 'tomillo','planta','Viveros Felix');
 
-INSERT INTO detalle_pedido VALUES( 1, ‘ARB01’, 10, 25.50, 1);
-INSERT INTO detalle_pedido VALUES( 1, ‘PLANT01’, 60, 5.25, 2);
-INSERT INTO detalle_pedido VALUES( 2, ‘ARB01’, 4, 25.5, 1);
+INSERT INTO detalle_pedido VALUES( 1, 'ARB01', 10, 25.50, 1);
+INSERT INTO detalle_pedido VALUES( 1, 'PLANT01', 60, 5.25, 2);
+INSERT INTO detalle_pedido VALUES( 2, 'ARB01', 4, 25.5, 1);
 ```
+
 !!!question "¿que pasaría en estos casos"
     - ¿Podríamos borrar el pedido 1 de la tabla pedido? 
     - ¿Qué ocurre con los pedidos 1 de la tabla detalle_pedido?

@@ -59,7 +59,7 @@ Una vista equivalente sería:
 
 ```sql
 CREATE OR REPLACE VIEW v_emp_dep AS
-SELECT e.nomemp,ve.fecnaemp, e.salemp,d.nomdep
+SELECT e.nomemp,e.fecnaemp, e.salemp,d.nomdep
 FROM empleado e, departamento d
 WHERE e.coddep=d.coddep;
 ```

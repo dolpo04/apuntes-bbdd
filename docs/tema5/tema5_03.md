@@ -17,7 +17,7 @@ Borrar los registros de la tabla clientes cuya ciudad sea Vigo.
 
 ```sql
 DELETE FROM clientes
-WHERE ciudad = "Vigo";
+WHERE localidad = "Vigo";
 ```
 
 ## TRUNCATE

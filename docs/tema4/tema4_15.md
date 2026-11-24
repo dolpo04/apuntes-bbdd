@@ -10,7 +10,8 @@ ADD [CONSTRAINT …] UNIQUE (nombre_columna, …) |
 ADD [CONSTRAINT …] FOREIGN KEY (nombre_columna, …) |
 CHANGE [COLUMN] nombre_columna_anterior definición_columna [FIRST | AFTER nombre_columna)]|
 RENAME COLUMN anterior_nombre_columna TO nuevo_nombre_columna |
-MODIFY definición_columna [FIRST | AFTER nombre_columna]| DROP COLUMNS nombre_columna |
+MODIFY definición_columna [FIRST | AFTER nombre_columna]| 
+DROP [COLUMN] [IF EXISTS] col_name [RESTRICT|CASCADE] |
 DROP PRIMARY KEY |
 DROP FOREIGN KEY fk_nombre |
 ```
@@ -43,7 +44,7 @@ dni VARCHAR(9) PRIMARY KEY,
 nombre VARCHAR(50),
 direccion VARCHAR(60));
 
-CREATE TABLE mascostas(
+CREATE TABLE mascotas(
 codigo INTEGER PRIMARY KEY,
 nombre VARCHAR(50),
 raza VARCHAR(50));

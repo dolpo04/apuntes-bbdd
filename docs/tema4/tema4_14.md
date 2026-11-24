@@ -1,7 +1,7 @@
 ## SINTAXIS
 
 ```sql
-SHOW CREATE TABLA nombre_tabla;
+SHOW CREATE TABLE nombre_tabla;
 ```
 
 Ejemplo:

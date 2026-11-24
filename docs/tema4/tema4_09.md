@@ -96,7 +96,7 @@ Ejemplo:
 CREATE TABLE detalle_pedido(
 codigo_pedido int(11),
 codigo_producto VARCHAR(15),
-cantidad int(11) CHECK (catidad >0),
+cantidad int(11) CHECK (cantidad >0),
 precio_unidad decimal(15,2),
 numero_linea smallint(6),
 PRIMARY KEY (codigo_pedido,codigo_producto)

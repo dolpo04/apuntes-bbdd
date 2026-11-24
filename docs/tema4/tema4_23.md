@@ -15,7 +15,9 @@ TO usuario [IDENTIFIED BY 'password'] [, user_name [IDENTIFIED BY 'password'] �
 	MAX_USER_CONNECTIONS count]
 ```
 
+!!!tip "en MariaDB"
 Si el usuario al que se le otorgan los privilegios no existe, el comando `GRANT` lo crea.
+Esto no lo podemos hacer en MySQL.
 
 Vamos a poner un ejemplo para poderlo ver más claro. Queremos crear un usuario llamado **usu01** con los permisos `insert, select, update, delete, create, drop y alter` sobre la base de datos **empleados**, y que solo se pueda conectar a ella desde cualquier máquina del dominio **ieslaencanta.es** (TO user01@’%.ieslaencanta.es’) usando una **contraseña** (IDENTIFIED BY 'usu01') con un límite de 10 consultas a la hora a cualquier tabla de la base de datos empleados:
 
@@ -94,7 +96,7 @@ Si ahora le queremos quitar el permiso de inserción al usuario usu02, por ejem
 ```sql
 REVOKE insert 
 ON empleados.centro 
-FROM usu02@"pc316.severoochoa.ies";
+FROM usu02@"pc316.ieslaencanta.es";
 
 REVOKE ALL PRIVILEGES 
 ON *.*
