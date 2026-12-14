@@ -120,4 +120,9 @@ nav:
       - Desactivar y Activar Restricciones de Integridad: tema5/tema5_07.md
       - Importar datos desde un fichero de texto: tema5/tema5_08.md
       - Exportar datos a un fichero de texto: tema5/tema5_09.md
+  - Tema 6:
+      - Introducción: tema6/tema6_01.md
+      - Consultas de Selección: tema6/tema6_02.md
+      - Consultas de Selección con Condiciones: tema6/tema6_03.md
+     
       
