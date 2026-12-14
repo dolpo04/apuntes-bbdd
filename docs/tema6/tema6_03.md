@@ -104,7 +104,7 @@ El operador `AND` permite combinar dos o más condiciones. Todas las condiciones
 
 **Ejemplo:**
 
-Mostrar los empleados cuyo salario sea superior a 1.500 € y que trabajen en el departamento 10.
+Mostrar los empleados cuyo salario sea superior a 1.500 € y que trabajen en el departamento `VENZS`.
 
 ```sql
 SELECT *
@@ -127,7 +127,7 @@ El operador `OR` permite combinar varias condiciones. Es suficiente con que se c
 
 **Ejemplo:**
 
-Mostrar los empleado que residen en Alicante o en Elche.
+Mostrar los empleado que residen en Alicante o en Orihuela.
 
 ```sql
 SELECT *

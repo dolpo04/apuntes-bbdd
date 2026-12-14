@@ -32,7 +32,7 @@ SELECT * FROM empleado;
 Mostraría todos los datos (con el * hacemos referencia a todas las columnas) de la tabla empleados.
 
 ```sql
-SELECT numemp, nomemp FROM empleado;
+SELECT codemp, nomemp FROM empleado;
 ```
 
 Mostraría el número y nombre de todos los empleados.
