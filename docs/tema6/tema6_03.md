@@ -446,20 +446,15 @@ En este caso, el cliente debe residir en Alicante y, además, su nombre debe com
 
 !!! warning "Cuidado con los paréntesis"
     No es lo mismo escribir:
-
     ```sql
     WHERE coddep = 'VENZS' OR coddep = 'PROZS'
       AND salemp > 1100;
-    ``
+    ```
     Que escribir:
-
     ```sql
     WHERE (coddep = 'VENZS' OR coddep = 'PROZS')
       AND salemp > 1100;
     ```
- 
     En la primera consulta, `AND` tiene prioridad sobre `OR`. Por tanto, se seleccionarán todos los empleados del departamento 'VENZS', independientemente de su salario, y también los empleados del departamento 'PROZS' cuyo salario sea superior a 1.100 €.
-
     En la segunda consulta, el salario superior a 1.100 € es una condición obligatoria para los dos departamentos.
-
     Por este motivo, es recomendable utilizar paréntesis para evitar ambigüedades y facilitar la lectura de las consultas.
